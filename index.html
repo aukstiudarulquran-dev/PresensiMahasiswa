@@ -47,13 +47,13 @@
                     const alamat = data.display_name || "Alamat tidak ditemukan";
 
                     // Step 3: Kirim ke Tally
-                    const tallyURL = `https://tally.so/r/q45a5Y?location=${encodeURIComponent(alamat)}`;
+                    const tallyURL = `https://tally.so/r/EkYBAX?location=${encodeURIComponent(alamat)}`;
                     document.getElementById("tallyframe").src = tallyURL;
                 })
                 .catch(err => {
                     console.log("Reverse geocoding error:", err);
                     const fallback = `${lat},${lng}`;
-                    document.getElementById("tallyframe").src = `https://tally.so/r/q45a5Y?location=${fallback}`;
+                    document.getElementById("tallyframe").src = `https://tally.so/r/EkYBAX?location=${fallback}`;
                 });
             }
 
